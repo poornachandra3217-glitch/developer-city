@@ -1,0 +1,21 @@
+[
+  {
+    "id": "city",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 0,
+      "title": "Developer City",
+      "subtitle": "Code. Data. Algorithms.",
+      "intro": "Explore my work through the streets of an interactive city.",
+      "accent": "#f8ab6a",
+      "lighting": "golden",
+      "graphics": "standard",
+      "ambient": "off",
+      "billboard": "DEVELOPER CITY"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "poorna",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 0,
+      "title": "Poorna Chandra",
+      "subtitle": "Computer Science & Engineering undergraduate",
+      "description": "I build with data, code and algorithms. My projects span Python ETL pipelines, PostgreSQL analytics, React dashboards and optimization tools.",
+      "location": "Chennai, India"
+    }
+  }
+]

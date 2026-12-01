@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sai-university",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 0,
+      "title": "Sai University",
+      "subtitle": "B.Tech in Computer Science & Engineering",
+      "date": "2025–2029"
+    }
+  },
+  {
+    "id": "narayana",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 1,
+      "title": "Narayana Junior College",
+      "subtitle": "Senior Secondary (XII), BIEAP",
+      "date": "2025"
+    }
+  },
+  {
+    "id": "lumbini",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 2,
+      "title": "Lumbini Vidyalayam",
+      "subtitle": "Secondary (X), SSC",
+      "date": "2023"
+    }
+  }
+]

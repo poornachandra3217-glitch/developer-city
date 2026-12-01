@@ -1,0 +1,86 @@
+[
+  {
+    "id": "garage",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 0,
+      "title": "Developer Garage",
+      "location": "garage",
+      "description": "Explore my software, data and algorithm projects."
+    }
+  },
+  {
+    "id": "lab",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 1,
+      "title": "Technology Lab",
+      "location": "lab",
+      "description": "See the tools and algorithms behind the work."
+    }
+  },
+  {
+    "id": "museum",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 2,
+      "title": "Achievement Museum",
+      "location": "museum",
+      "description": "Browse certifications, workshops and achievements."
+    }
+  },
+  {
+    "id": "campus",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 3,
+      "title": "University Campus",
+      "location": "campus",
+      "description": "Visit my education timeline."
+    }
+  },
+  {
+    "id": "office",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 4,
+      "title": "Recruitment Office",
+      "location": "office",
+      "description": "Find my profile, experience and résumé."
+    }
+  },
+  {
+    "id": "contact",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 5,
+      "title": "Contact",
+      "location": "contact",
+      "description": "Find my public contact links."
+    }
+  }
+]

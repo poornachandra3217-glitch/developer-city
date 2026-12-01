@@ -1,0 +1,84 @@
+[
+  {
+    "id": "foodflow-360",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": true,
+      "order": 0,
+      "title": "FoodFlow 360",
+      "subtitle": "Data engineering",
+      "description": "A Python ETL pipeline validated, standardized and loaded 1,000 public NYC 311 food complaint records into PostgreSQL in a test run. SQL joins, aggregations and window functions analyze complaint patterns and a separate synthetic delivery dataset.",
+      "stack": "Python, PostgreSQL, SQL",
+      "repo": "https://github.com/poornachandra3217-glitch/foodflow360"
+    }
+  },
+  {
+    "id": "ecommerce-analytics",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": true,
+      "order": 1,
+      "title": "E-Commerce Sales Analytics",
+      "subtitle": "Inventory optimization",
+      "description": "A React dashboard backed by FastAPI and PostgreSQL tracks sales and flags low inventory. The import pipeline handles duplicate transactions and returns.",
+      "stack": "React, FastAPI, PostgreSQL",
+      "algorithms": "Merge sort, binary search, min-heap and greedy restocking.",
+      "repo": "https://github.com/poornachandra3217-glitch/ecommerce-analytics",
+      "live": "https://ecommerce-analytics-orpin.vercel.app/"
+    }
+  },
+  {
+    "id": "cargofit-3d",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": true,
+      "order": 2,
+      "title": "CargoFit 3D",
+      "subtitle": "Cargo optimization · Team project",
+      "description": "Selects cargo under truck weight and volume constraints, then uses a geometric heuristic to check whether selected packages fit inside the truck.",
+      "stack": "Dynamic programming, 3D packing",
+      "algorithms": "First-come first-served, greedy, 0/1 knapsack and a 3D packing heuristic.",
+      "repo": "https://github.com/poornachandra3217-glitch/CargoFit_3D"
+    }
+  },
+  {
+    "id": "chargeroute",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 3,
+      "title": "ChargeRoute",
+      "subtitle": "Campus shuttle charging · Team project",
+      "description": "Compares greedy, dynamic programming, brute force and binary lifting to minimize charging stops along a fixed route with a limited battery range.",
+      "algorithms": "Greedy, dynamic programming, brute force and binary lifting."
+    }
+  },
+  {
+    "id": "mantra-learning-academy",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 4,
+      "title": "Mantra Learning Academy",
+      "subtitle": "Web development",
+      "description": "A responsive, multi-page educational website with JavaScript navigation, an FAQ accordion and client-side form validation.",
+      "stack": "HTML, CSS, JavaScript",
+      "repo": "https://github.com/poornachandra3217-glitch/mantra-edu-site"
+    }
+  }
+]

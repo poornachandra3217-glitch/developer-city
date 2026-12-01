@@ -1,0 +1,15 @@
+[
+  {
+    "id": "github",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 0,
+      "title": "GitHub",
+      "link": "https://github.com/poornachandra3217-glitch"
+    }
+  }
+]

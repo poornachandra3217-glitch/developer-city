@@ -1,0 +1,65 @@
+[
+  {
+    "id": "hackerrank-problem-solving",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 0,
+      "title": "Problem Solving (Basic)",
+      "subtitle": "HackerRank"
+    }
+  },
+  {
+    "id": "n8n-workshop",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 1,
+      "title": "Agentic AI and Workflow Automation with n8n",
+      "subtitle": "Sai University"
+    }
+  },
+  {
+    "id": "power-bi-workshop",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 2,
+      "title": "Data Visualization and Business Intelligence using Power BI"
+    }
+  },
+  {
+    "id": "modern-web-development",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 3,
+      "title": "Modern Web Development Workshop"
+    }
+  },
+  {
+    "id": "master-git",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 4,
+      "title": "Master Git Today",
+      "subtitle": "Unstop"
+    }
+  }
+]

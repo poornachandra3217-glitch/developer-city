@@ -1,0 +1,54 @@
+[
+  {
+    "id": "languages",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 0,
+      "title": "Languages",
+      "description": "Python, SQL, JavaScript, C, HTML and CSS"
+    }
+  },
+  {
+    "id": "data-engineering",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 1,
+      "title": "Data Engineering",
+      "description": "REST API ingestion, ETL, validation, deduplication, PostgreSQL and SQL window functions"
+    }
+  },
+  {
+    "id": "frameworks",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 2,
+      "title": "Frameworks and Libraries",
+      "description": "Pandas, FastAPI and React"
+    }
+  },
+  {
+    "id": "algorithms",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "draft": null,
+    "published": {
+      "assets": [],
+      "featured": false,
+      "order": 3,
+      "title": "Algorithms and Tools",
+      "description": "Data structures, dynamic programming, greedy algorithms, Git, GitHub, Postman and pgAdmin"
+    }
+  }
+]
